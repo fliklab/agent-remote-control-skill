@@ -8,6 +8,10 @@
 2. Codex에서는 `agent-remote-control/` 폴더를 프로젝트의 `.agents/skills/` 아래에 복사합니다. 다른 에이전트에서는 해당 도구의 스킬 등록 위치를 이용하거나 `SKILL.md`와 참조 파일을 함께 전달합니다.
 3. `$agent-remote-control`로 호출하거나 “이 작업은 사람에게 화면 제어를 넘겨야 해”라고 요청합니다. 최초 사용 전에 [설치 및 연결 조건](agent-remote-control/references/operator-setup.md)을 확인합니다.
 
+## 전제조건과 라이브러리
+
+[REQUIREMENTS.md](REQUIREMENTS.md)에서 에이전트·맥미니·접속 기기별 조건과 고정 패키지 버전을 확인할 수 있습니다.
+
 ## 범위
 
 - 이 저장소는 스킬과 운영 안내를 제공합니다. 맥미니에서 실행할 별도 Remote Control Gateway나 VNC 서버를 설치하지 않습니다.
